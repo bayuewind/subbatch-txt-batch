@@ -1,0 +1,811 @@
+好我们今天来看一下这款由P社发行
+而且支持创意工坊的极致战略基地防御游戏啊
+这游戏暂时可以翻译成黎明陨落
+他目前在steam上也是特别好评
+那我觉得这游戏对魔兽争霸
+系列的致敬程度真的是非常高的
+你基本上可以把它理解成是
+P社版的魔兽争霸三
+不过他在具体的玩法机制上跟前者比
+还是有不少区别的
+比如他的基地建设环节就非常简化啊
+各种建筑都是直接造
+然后资源生产环节也只要加减农民数量就行
+加工素材也可以直接用鼠标点击生产
+唉这样一来
+你就可以把更多精力放到外出探索以及战斗上
+另外他的部队生产环节更像要塞系列那种啊
+啊你需要先把武器装备做出来才能出兵
+除此之外
+他的英雄培养环节也非常的2P计划啊
+英雄升级后
+你可以直接在游戏里面点选英雄的主动技能
+以及天赋数
+野外刷出来的各种装备也带有随机词条
+然后我在之前的导火版试玩视频中
+也展示过他很有特点的生存模式啊
+啊就是白天建家的同时只是培养英雄
+让他外出打野练级刷装备
+晚上天黑后就要躲在家里抵御亡灵入侵
+感觉这个玩法就相当的受欢迎啊
+那这次它的发售版本也是更新了官方简中
+而且解锁了战役模式啊
+我试了下
+感觉战役模式的魔兽味要比生存模式更浓厚啊
+RTS老玩家应该会喜欢
+所以就发个视频再给大家做个参考吧
+来开始啊
+然后他这个正式版有战役模式
+生存模式
+然后还有一个应该是地图编辑器啊
+哦他现在已经支持这个mod了
+然后看一下战役模式啊
+黑暗觉醒章节一开始这什么选英雄吧
+他这边的装备是空的
+左下角这边有库存
+他这意思是不是过了一关以后
+有些装备是可以继承的
+然后存到你的这个仓库里面
+诶这个还挺好的
+就是说你在局内刷到的装备可以保存到局外
+OK难度简单难度先来搞一下有没有剧情啊
+哎有
+Darkness
+所以这个叫达尔佛的地方是一个是一片土地啊
+Once within the ruins twisted monstrosity
+Overwhelmed us
+We couldn't save a single mage out of desperation
+I fled to a chamber cornered
+And alone
+It was there that a shard mysterious among hidden
+Merged with me
+As i approached its glow this new power
+Allowed me to escape the wastes
+But deep in the guilt
+i felt把那些法师放在那个地方了
+With arcane guidance of the tall order
+他反而获得了那个碎块
+然后自己获得能力
+A testament to human dominance
+Yet through its creation
+The shards power awakened
+最快唤醒了什么黑暗力量
+As an archmate of a ram
+Thal
+It is my duty to investigate and safeguard
+The realms of humans
+at last铁峰山脉
+The air trembles with restless magic
+My protection detail should be nearby
+But first i must locate their camp
+真的有点像是在玩这个咳五三啊
+左键框选右键移动
+然后教程啊
+SWD移动这个视角
+Z和X旋转视角
+鼠标滚轮缩放啊
+操作还是非常舒服的
+选定右键移动
+感觉就是这个魔兽RPG啊
+魔兽RPG烧掉他们的旗帜
+摧毁兽人旗帜
+一上来就要打兽人
+感觉就是一个平行世界的魔兽争霸分啊
+打掉了
+然后爆了个装备是吧
+铜戒指稀有度哎都有翻译了
+词条都有翻译了
+好评好评库存
+然后放到装备上
+加五能量加三攻击伤害
+OK啊
+舒服了
+看着就舒服
+看着就舒服
+画风很舒服
+然后刷装备系统也很舒服
+把这些东西打掉
+会不会有东西啊
+会不会有宝贝啊
+没有
+现在要干什么
+这我不是已经装备了吗
+他要摧毁五面兽人旗帜
+这是个支线任务吧
+战役改了
+他这本身就没有战役吧
+demo版本身就没有战役
+然后正式版新加的战役啊
+之前demo版又没有什么战役的
+就是一个生存模式呀
+Yes
+野猪哎
+这什么意思啊
+被戳死了
+被人类的这陷阱啊给戳死了
+来到了人类的营地
+那就没children captain thought
+就非常的这个魔兽三的味道
+你看这个士兵的护甲也很
+魔兽三那个人族的护甲
+Crag marshamans were seen near an ancient
+Tomb
+Not far off cragmar
+Disecrating the tomb
+Near our lands
+They must be drawn by awakened magic then
+Let's find these beasts together
+And put them in the sword
+人类这么的吗
+We must investigate and learn their intent understood
+We brought supplies
+Take what you need
+We're ready to march on your command
+Art mage
+Ok
+备好武装
+这边有现成的这个装备吧
+收集营地物资
+看一下这两瓶药吗
+这是
+这是治疗药水
+治疗药水没有快捷键吧
+拜
+现在要从这里出去啊
+还是说右边了
+应该是右边
+今后我的调遣OK有三个士兵了
+长矛手
+弓箭手哦
+没有弓箭手
+有个索恩队长
+选择你的英雄或任意部队
+然后按住CTRL加数字来创建这队伍啊
+阿杰斯操作
+操他的法师现在还没有这个法术啊
+应该要等会等会才会学到
+F5保存
+F5快速保存
+Ok
+但
+目标是在正上方
+这边过不去
+要绕路
+左上角或者右下角
+右下角先看一下
+Yes
+就真的很有这个五三任务的味道
+哼
+泰沃斯安这个沃三这个战役啊
+非常像非常像味道
+非常纯正
+这些都是经验值
+没东西啊
+绕过来了
+那这条路是干什么的
+With wisdom
+I moorks ahead
+Let me charge first
+My arm can withstand their attacks
+so所有人
+他有没有技能
+好像没技能
+用英雄来抗一下线
+稍微哎呦
+这要被打死了
+OK升级了
+学习一下法术
+看一下奥数光线
+从英雄身上发射一束光线
+持续三秒
+这是个AOE
+然后这是什么
+火球术
+火球术
+奥术力量
+这是提高友军伤害的
+然后这是治疗光环
+要不先来治疗光环吧
+治疗光环
+然后Q键回血
+这是要答复DARFALL
+翻译过来大概就是什么黎明陨落的意思吧
+这人死在这里了
+Perfect
+这人能不能救啊
+Yes
+这应该要继续往前走吧
+啊这兽人营地咳
+这个风格也太接近了吧
+这不就是兽人主基地的这个建筑吗
+准备好了
+是我们的毛兵啊
+Our king wings guide me
+Your order
+野猪打掉perfect
+但他这个剧情模式啊
+任务模式
+能否体现出他这游戏的这种基地
+建设的这个特点
+其实他那个生存模式更好玩一点
+我觉得生存模式这是白天建基地
+然后晚上这个守家啊
+守家治疗泉水
+我靠这种东西也有啊
+咳这也太致敬了吧
+太致敬了
+对
+这个真就是非常的魔兽三
+perfect咳
+Yes
+Attacky
+我跟队长顶上去啊
+把这弓箭手干掉
+就追着我这血少的砍
+With wisdom i move
+对
+就是魔兽RPG风格的游戏啊
+拜但他主要好玩的地方还是他的那个生存模式
+我觉得之前那个demo版有生存模式
+这个回能量
+这个回血
+With wisdom
+I move
+这里呢这里两条路
+这边有个死人
+Fine
+Or txia nrace
+我靠直接杀人了
+放技能
+他这个好像杀怪不会掉金币啊
+No my sweet laura
+I am too late
+Those monsters will pay my grandfather's sword and armor
+Maybe the orks
+Didn't loot them
+Yet
+他变士兵了
+从一个毛病变成了一个fort man啊
+Order
+Magic strike for
+太致敬了
+实在太致敬了
+之前他那个玩他那个demo版还没觉得那么自信啊
+一玩他的这个善意
+觉得这个致敬程度实在是太高了
+Yes
+这边要往哪里走呢
+他们就是这样困住商队的
+这边有点东西啊
+啊一本书
+这是啥知识书
+获得特技点
+这经验书都有
+然后获得一个技能啊
+学个什么东西呢
+来个火球术
+这是不能用吗
+哦特技术是在右边
+这个是能力书
+然后特技术这是天赋啊
+就获得了天赋点
+他左边这里是主动技能
+然后右边这里是天赋
+树收割时获得资源加20%
+他这游戏英雄啊也是可以去砍树挖矿的啊
+可以当农民砍树挖矿
+这是他的特点
+幸福加成激励光环
+生命值提高攻击伤害
+攻击速度
+攻击伤害吧
+Your order
+然后现在只能往往哪里走啊
+左边这里也过不去啊
+with wisdom move调查
+但格洛克的活动
+英雄可以和自动发布者进行一个交互
+所以现在要走另外一条路吧
+应该是要走另外一条路
+这个真的一模一样一模一样
+你可以说是他是魔兽争霸3.5哇
+这熊救他一下
+就是不是特别便宜
+不是特别便宜哎爆了一个披风啊
+轻型护甲5L五
+生命值15能量
+OK获得了一个弓箭手
+那这条都是死路了
+所以我们要怎么走呢
+这边路都封住了呀
+要退回去啊
+可能要退到这里
+然后再往左边走
+然后加速啊
+他这是可以加速
+看正上方可以两倍速周期
+目前大概70块钱吧
+有order往左边走
+With wisdom
+I move
+Yes
+加速perfect
+全员做好战斗准备
+我靠被埋伏了
+弓箭手
+弓箭手出去
+弓箭手出去
+英雄升级了
+看一下
+把这个火球术点出来
+御剑法术
+他这怎么直线设计的
+我靠我靠嗯
+喝口血喝口血
+差点G啊
+差点记
+With wisdom
+I move
+路杀了吃肉
+你以为是帝国时代啊
+把血瓶吃了
+血瓶吃了
+这个你可以当做魔兽争霸
+真的是太魔兽争霸了
+致敬
+这程度真的非常高
+这有个猎人
+妨碍了他的狩猎
+给他三块巨型老鼠肉
+这边还有一些小的支线任务
+Five
+Done
+Yes
+那肯定比魔兽争霸重制版要好啊
+那重制版毕竟是老的东西
+这游戏其实它的玩法是不一样的
+Like magic rain
+他的那个生存模式
+主要主要的玩法是不一样的
+你也就看他这个战役模式啊
+有点像
+其实他这个这个在生存模式里的
+这个玩法是不一样的
+他是一个守家的玩法
+老鼠皮
+然后各种细节机制也不一样
+等下看一下好了
+等下去看一下他的这个生存模式你就知道了
+知书再拿一个技能点提高生命值
+你看他这个英雄的这各种能力可以随时提升啊
+这个就跟魔兽争霸不一样
+然后他这个建造系统其实是比较简化的
+他那个农民什么
+就是你只要在那些这个啊
+这个这个资源采集点把他分配进去就行了
+有点像那种这个这个怎么说呢
+城市建造游戏啊
+就把农民直接分配进去
+他们就会自动工作了
+然后还有一些建筑
+它是不需要分配农民的
+也就是说这游戏你其实是不用怎么控制农民的
+比较简化
+一个鞋子
+获得了一个鞋子
+就是叫DARFALL
+你其实可以把它理解成
+是一个P社版的魔兽争霸三哼
+因为他P社发行的
+但他是啊
+paradox arc发行发行
+质量其实不错
+破烂背包加三个库存格子啊
+加背包格子啊
+这边两条路
+我靠这边有个这么大的熊猫
+我求速
+Yes
+熊打掉也没什么好处啊
+受困的狼
+救他试试
+逃走了perfect
+哎这不会包我们了吧
+哦给了我一法杖
+法杖加四魔法伤害
+Ok
+摸尸体啊
+哪里有尸体啊
+他这个东西怎么说呢
+只要死掉以后都会爆出来
+你不用自己去摸尸体
+对他这游戏出兵的话是类似那个要塞的
+他需要先把把各种士兵的那些武器做出来
+然后再出兵
+开始首领阵
+所以他就是这种风格是不会拍摄
+非常接近这个魔兽争霸
+但细节机制是不一样的
+You cannot fathom the power
+You seek work the relic
+Will be your doom
+古老仙灵这天灾入侵啊
+These toto train your essence
+Speak now the artiflies within a ruin
+Hidden deep in the dead lands
+The only place unconsumed by fire
+Reg knock your desecration ends
+Here are the major rise at last
+你看这兽人说话的腔调哈
+跟摩托车吗一模一样
+On the move
+打掉
+啊又升级了又升级了
+提高友方伤害或者奥数光线
+提高友方伤害吧
+先把左边打掉吧
+这任务也没什么难度啊
+不高
+拿弓箭手干什么
+仇恨怎么拉到这个远程身上了
+来把这先打掉啊
+Quickly mortals
+Step into the light
+这古老仙灵是好的还是坏的
+好像是好的
+你看他会帮我们回血
+应该是好人
+哎呦哎搞错了
+这有点像是
+这个暗黑破坏神里那个大天使的感觉
+Free at last feel the light of sara
+这是什么意思啊
+感受晨曦之王哦
+他会在这里自自动给你治疗
+回一下回回回一下这个能量
+反正我靠
+为什么这兽人这这么强啊
+我的弓箭手为什么在这里
+打几个小兵
+打那么刺激
+Come speak to me mortals
+I cannot hold this for much longer
+Your order
+被束缚的灵魂完成了
+他这一关打了15到20分钟吧
+Reveals a hidden de a relic of demonic
+Origins sealed
+Long ago by an alliance of mortals
+This dark power awakens once more a power that could bring about the
+Doom of humanity
+Rag knock armed with his curse
+Knowledge
+Flees
+Toward forces beyond his grasp
+The spirits
+Final words become faint echoes as his form fades into nothingness
+but力量被吸了
+被兽人吸了
+From relic ruin
+张杰二
+哎你看他的装备都是保留的
+这不错
+简单的多
+As we approach the past leading into the deadlands
+The air thickens with dark energy to our astonishment
+We see ragnock communing with an ancient obelilesk
+From afar he spots us
+And begins desperately training the life force from his
+Orks one by one
+Leaving them to perish in agony and confusion
+The crushing pressure
+Mounts until a massive surge erupts from the abulusk
+Forming a towering barrier that cuts off our chase
+I step forward focusing on the barrier channeling every ounce of power
+I direct my energy at its heart within seconds
+I stagger as pain sears
+My hands
+The barrier holds fast resisting my efforts
+No alternative remains
+The barrier must be breached
+I dispatch on thal majors
+Knowing that their combined power
+can gra去找达达人的法师了
+That barrier
+The obelisk has been fed on our enemy's blood
+A grim spectacle indeed yet
+The pass is sealed rag
+Not seems to be one step
+Ahead
+What are your orders we hold here
+Until they ran fall majors arrive
+Let's just hope our scout is fast enough
+We can set up a base here
+But i suggest we secure that narrow pass to the west
+As our forward camp
+这这个魔兽味也太重了吧
+他这个魔兽的味道
+感觉比之前我那个介绍过那个啊
+用那个AI操作的那个类魔兽的游戏还要魔兽
+因为他的这种剧情的这种气氛啊
+氛围什么的就非常像
+太像了
+在这里守着啊
+侦察兵回来了
+哦他这边有骑兵
+Our king wings guide me
+差不多了
+Archmage at your service
+接管主楼
+接管主楼现在要干什么
+右边哦
+这边就是基地建设环节了
+他的从第二关开始啊
+就这基地建设环节了five
+德里克大师
+这个就是你主基地
+OK开始教你怎么样建造了
+怎么要守家了
+首先造一个伐木场
+伐木厂
+伐木厂
+伐木厂
+伐木桑OK
+在老家的这个区域里面啊
+可以自动回血
+然后直接把这个农民啊
+哎按这个加件分配进去就可以了
+当然你可以啊
+你需要把这个工人先造出来
+你要把这个工工人先造出来
+人口还是需要有的
+只派一名工人
+我就只派俩
+工人还没做出来
+还没造出来
+加速吧
+稍微加点速
+OK你看它就会自动去砍树了
+嗯好像是你自己也不能控制这个
+只能用来分配
+然后这个英雄也可以砍树啊
+你看英雄也可以砍树
+英雄砍树的时候会消耗他的这个能量哎
+会消耗他的这法力值
+但他好像砍树的话比一般的农民要砍的多一点
+然后他砍树的话好像会获得经验值来
+或会获得经验值
+这就是跟魔兽不太一样的地方
+走到这基地范围啊
+他就会把这木材放进去
+OK下一个
+然后已经带回组合了
+跳过
+建造更多的房屋
+这是人口上限
+啊自动建造不需要工人建造咳
+他是一个类似那个红警那样的建造模式
+他这游戏就是非常的简化
+非常简化啊
+虽然魔兽味道很重
+但是他的这个各种操作都非常简化
+他就是想让你把这个精力哦
+放在这个控制英雄啊
+控制战斗上
+现在要搞一个采石场
+采石场哪里呢
+这边石头比较多
+或者这里啊
+再来两个工人
+先自己挖一下
+然后要建农场哎
+这游戏是有这个食物的设定
+就是如果你食物不足的话
+所有人啊都会开始掉血
+所有的农民也好
+兵种也好啊
+士兵也好
+都会开始掉血
+所以你需要有这个粮食储备啊
+你看他这边有一个收入和消耗的比例
+好像英雄是你看英雄随身携带的存粮
+不属于稳定食物来源
+不算入其中
+反正就是也可以外出啊
+狩猎把那些肉带回来
+就放在你的这个英雄的这个背包里面
+食物耗尽就会挨饿
+最终死亡来
+种田
+多存点农民人口又到上限了
+让英雄激励工人
+靠近工人
+能够激励啊
+靠近工人
+持续十秒
+哦他头上会出现一个标志
+然后他们的工作效率就会提高
+监工监工提高他们的工作效率
+生存一名木匠来制作木板
+这个就是一个进阶的资源加工
+资源加工
+他这木材还不太够
+再挖一点英雄
+再干点活
+木材不够
+但你可以把它想象成P社版的魔兽争霸三
+five工匠
+这能不能稍微近一点
+这里
+生产木板
+左下角点两下就行了
+Our king winds guide me
+这不已经生出来了吗
+Yes
+跳过
+然后做一个
+制作石头的东西啊
+切石切石匠石匠
+然后做成砖头
+这个可以用来造城墙
+跳过on the move
+现在要做灯啊
+他这游戏到了晚上的话
+如果你的工人处在黑暗环境中
+会降低效率啊
+工作速度会减慢
+战士的战斗力会下降
+他有一个白天干活
+晚上守家的环节
+运用策略将城市围住
+保护这个工人和建筑啊
+他现在只能做木头的栅栏
+这这是怎么围呢
+围这里
+资源有点不太够
+跳过
+建造一个弩炮需要15个石板
+六个石砖
+我这石板还不太够
+哎呀资源不够啊
+资源不够啊
+东西都很缺
+东西都很缺
+啊这英雄也去砍树吧
+砍树吧
+将弩炮放在墙后
+保护工人
+建筑
+Our king wins guide me
+效率好低啊
+20木材
+弩炮放这里啊
+保卫基地这么快开始了
+直接从上面过来了
+建造兵营
+操敌人来了
+你才告诉我要建造兵营啊
+你这
+两个两个五级的兽人
+那应该能挡得住的吧
+靠我英雄一个人就够了
+还是缺资源
+还是缺资源
+哎king wskide me
+用错技能了
+哎他怎么在卡斯
+哎呦呦
+算了算了
+引到弩炮这里
+引到弩炮这里
+按错了
+按错了
+法师抗住啊
+奶一口奶一口
+哎让他打这个这个墙壁
+Ok ok
+还是削木本
+还是缺木本
+啥都缺
+啥都缺
+这个
+城市来点这这这这
+这边都能照到了
+这边都能照到了
+伐木工其实还是要再来一个伐木工
+一个不够
+安光1月不够
+木板石砖全部都是缺的
+全部都缺了
+A spell for your thoughts
+Where ism
+这个什么情况
+晚上要来了
+我到现在还没把兵役造出来
+我们必须猎杀那些野兽
+猎杀主楼附近的凶猛怪兽
+疯了吧
+哎但是有这个鹿鹿肉和鹿皮哦
+OK兵役搞出来了
+因为这位置不太好
+他只能这样了
+获得了鹿肉和鹿皮
+可以交给主楼
+这也是食物
+建立一支军队
+把这墙再稍微封一下
+我现在资源还是有的
+资源还是有的
+是吧
+食物不够哦
+食物有缺口
+食物有缺口
+没关系啊
+没关系的
+这个这资源都不够了
+建造长矛手
+长矛手不需要做这个武器啊
+如果你要弓箭手的话
+他需要在这边哎
+把这个弓箭做出来
+但现在我们还是缺木材
+太缺了
+单位可以帮你探索地图
+啥炮手
+他在等待法师到来
+怎么要等一个小时啊
+猎杀
+升级了
+这是啥哦
+修理修理建筑
+修理建筑
+然后这边
+做点工具
+把这个装备移到库存中啊
+哦这个东西是不是我用的
+可以放到这个
+移动到主楼什么意思啊
+哦这边可以转化
+你看这边有个有一个哎
+把武器转化成资源的这个图标
+这样就好了
+两名农民
+两个伐木工人
+两个矿来促进我的发展
+我现在粮食不够
+需要种田
+还有没有什么狂暴的动物啊
+这边有
+five猎杀
+他就是一个比较简化版的操作
+有的
+往前走
+栅栏
+往这边再造一点一点剑过来
+他这个搞士兵好像不需要消耗你的农民啊
+Five
+这边还有猎物
+这边还有三个
+这是P社版的魔兽争霸三
+这啥玩意儿
+这边还能采一些食物
+拜
+汇报任务
+又缺木材
+再也不用担惊受怕了
+黑暗侵袭完成
+然后再过几分钟
+兽人要过来了
+获得了一个法师帽
+Ok
+护甲套组哦
+三个护甲槽
+都装备着相同种类的护甲
+就能给英雄赋予属性加成
+就是全部都是中型或者全部都是重型
+或者全部都是轻型
+会加一个套装的属性啊
+这还挺好的
+全部的轻型护甲
+所以获得了魔法加成
+还有这个套装啊
